@@ -1511,8 +1511,8 @@ p { text-wrap: pretty; }
 }
 /* Swatch is the solid PSYPACT blue (the hover/active color of map states),
    so the legend mirrors what the visitor sees on touch, not the resting fill. */
-.psypact-map__swatch--effective { background: var(--psypact-blue); border-color: var(--psypact-blue); }
-.psypact-map__swatch--not { background: #ECEEF1; border-color: #d0d4db; }
+.psypact-map__swatch--effective { background: #0097b2; border-color: #0097b2; }
+.psypact-map__swatch--not { background: #9CA3AF; border-color: #6b7280; }
 
 /* Viewport relative for tooltip positioning. */
 .psypact-map__viewport {
@@ -1542,15 +1542,15 @@ p { text-wrap: pretty; }
 }
 /* PSYPACT-effective states use the PSYPACT brand blue so the map ties
    back to the logo above. Pale fill at rest, full brand blue on hover/focus. */
-.psypact-map__state--effective { fill: var(--psypact-blue-pale); }
+.psypact-map__state--effective { fill: #0097b2; }
 .psypact-map__state--effective:hover,
-.psypact-map__state--effective:focus { fill: var(--psypact-blue); outline: none; }
+.psypact-map__state--effective:focus { fill: #007a91; outline: none; }
 .psypact-map__state--effective:focus-visible { outline: 2px solid var(--navy); outline-offset: 1px; }
 
 /* Non-PSYPACT states: light gray, slightly darker on hover. */
-.psypact-map__state--not { fill: #ECEEF1; }
+.psypact-map__state--not { fill: #9CA3AF; }
 .psypact-map__state--not:hover,
-.psypact-map__state--not:focus { fill: #d4d8df; outline: none; }
+.psypact-map__state--not:focus { fill: #7d848f; outline: none; }
 .psypact-map__state--not:focus-visible { outline: 2px solid var(--navy); outline-offset: 1px; }
 
 /* DC circle uses the same state classes; ensure stroke visible. */
