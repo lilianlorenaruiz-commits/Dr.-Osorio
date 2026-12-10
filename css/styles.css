@@ -1441,7 +1441,7 @@ p { text-wrap: pretty; }
 .psypact-badge__title { font-size: 15px; font-weight: 700; color: var(--navy); line-height: 1.25; }
 .psypact-badge__sub { font-size: 12px; color: var(--text-light); }
 
-/* PSYPACT states: flex-wrap grid of 43 chips.
+/* PSYPACT states: flex-wrap grid of 44 chips.
    teal-pale background with subtle border, navy text. */
 .psypact-states-label {
   text-align: center;
@@ -1610,7 +1610,7 @@ p { text-wrap: pretty; }
   pointer-events: none;
 }
 
-/* Alphabetical list of the 43 PSYPACT-Effective jurisdictions, shown
+/* Alphabetical list of the 44 PSYPACT-Effective jurisdictions, shown
    below the map as a textual companion. Grid auto-fit handles responsive
    columns without media queries; long names like "Northern Mariana
    Islands" stay on one line via the minmax 200px floor. */
